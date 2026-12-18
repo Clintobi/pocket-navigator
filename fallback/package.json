@@ -1,0 +1,1 @@
+{"dependencies":{},"description":"Fallback route for Pocket Navigator: Vercel app on Keiki's external harness, calling Monid's REST API directly.","devDependencies":{"@vercel/node":"^5.0.0","typescript":"^5.6.0"},"name":"pocket-navigator-fallback","private":true,"scripts":{"dev":"vercel dev","typecheck":"tsc --noEmit"},"type":"module","version":"0.1.0"}
